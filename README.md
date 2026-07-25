@@ -8,7 +8,7 @@
 
 An end-to-end Machine Learning pipeline and data engineering solution built in Python to predict passenger transport outcomes following the _Spaceship Titanic_ collision in the year 2912.
 
-> **Academic Context & Portfolio Preservation**: Developed in 2026 as a core project for the **Introduction to Machine Learning** (_Introdução à Aprendizagem Automática_) course — within the BSc in Software Engineering program at the Faculty of Sciences of the University of Lisbon (FCUL). The project was delivered after rigorous validation, achieving a final grade of 18.5 / 20. This codebase was refactored and professionalized for portfolio preservation, clean documentation, and compliance with industry standards.
+> **Academic Context & Portfolio Preservation**: Developed in 2026 as a core project for the **Introduction to Machine Learning** (_Introdução à Aprendizagem Automática_) course — within the BSc in Software Engineering program at the Faculty of Sciences of the University of Lisbon (FCUL). The project was delivered after rigorous validation, achieving a final grade of 18.0 / 20. This codebase was refactored and professionalized for portfolio preservation, clean documentation, and compliance with industry standards.
 
 ---
 
