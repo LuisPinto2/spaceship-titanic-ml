@@ -16,7 +16,7 @@ An end-to-end Machine Learning pipeline and data engineering solution built in P
 
 - **End-to-End ML Pipeline:** Decoupled data execution flow covering Exploratory Data Analysis (EDA), domain-specific feature engineering, missing value imputation, and model hyperparameter tuning.
 - **Exploratory Data Analysis (`seaborn`, `matplotlib`):** Statistical analysis of class distribution, collinearity matrices, non-linear relationships, and spatial cabin distributions.
-- **Advanced Feature Engineering:** Deconstruction of complex string identifiers (`Cabin`, `PassengerId`) and non-linear log transformations `($\log(x + 1)$)` to handle long-tailed spending distributions.
+- **Advanced Feature Engineering:** Deconstruction of complex string identifiers (`Cabin`, `PassengerId`) and non-linear log transformations ($`\log(x + 1)`$) to handle long-tailed spending distributions.
 - **Cross-Validation & Leakage Prevention:** Enforced strict pipeline boundaries using `scikit-learn` transformers to prevent data leakage between training and validation folds during imputation and target encoding.
 - **Model Evaluation:** Supervised binary classification benchmark comparing tree-based ensembles (Random Forest, Gradient Boosting) against regularized linear baselines.
 
