@@ -2,9 +2,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Academic Project](https://img.shields.io/badge/Academic--Project-FCUL--2026-blue)](#academic-context--attribution)
-[![Grade](https://img.shields.io/badge/Grade-18%20%2F%2020-brightgreen)](#academic-context--attribution)
+[![Grade](https://img.shields.io/static/v1?label=Grade&message=18%20/%2020&color=brightgreen)](#academic-context--attribution)
 [![Language](https://img.shields.io/badge/Language-Python%203-blue)](#technical-specifications--architecture)
-[![Focus](https://img.shields.io/badge/Focus-Data%20Science%20%7C%20Classification-orange)](#technical-specifications--architecture)
+[![Focus](https://img.shields.io/static/v1?label=Focus&message=Data%20Science%20%7C%20Classification&color=orange)](#technical-specifications--architecture)
 
 An end-to-end Machine Learning pipeline and data engineering solution built in Python to predict passenger transport outcomes following the _Spaceship Titanic_ collision in the year 2912.
 
